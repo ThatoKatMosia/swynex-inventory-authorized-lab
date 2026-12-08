@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title description">
+  <title id="title">Synthetic alert inventory processing pipeline</title>
+  <desc id="description">A four-stage Python pipeline validates a synthetic CSV, aggregates authorized assets, enriches synthetic metadata, and writes inventory and validation results.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111e2e"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#020617" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="430" rx="26" fill="url(#bg)"/>
+  <text x="56" y="62" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">FROM SYNTHETIC ALERTS TO A VERIFIED INVENTORY</text>
+  <text x="57" y="91" fill="#a9bacb" font-family="Segoe UI, Arial, sans-serif" font-size="16">A reproducible, standard-library Python workflow</text>
+
+  <g filter="url(#shadow)">
+    <rect x="52" y="142" width="220" height="190" rx="17" fill="#152538" stroke="#28445d"/>
+    <rect x="326" y="142" width="220" height="190" rx="17" fill="#152538" stroke="#28445d"/>
+    <rect x="600" y="142" width="220" height="190" rx="17" fill="#152538" stroke="#28445d"/>
+    <rect x="874" y="142" width="274" height="190" rx="17" fill="#152538" stroke="#2dd4bf" stroke-opacity=".55"/>
+  </g>
+  <g fill="none" stroke="#477184" stroke-width="2">
+    <path d="M277 237 H315"/>
+    <path d="M551 237 H589"/>
+    <path d="M825 237 H863"/>
+  </g>
+  <g fill="#5eead4">
+    <path d="M315 231 L325 237 L315 243 Z"/>
+    <path d="M589 231 L599 237 L589 243 Z"/>
+    <path d="M863 231 L873 237 L863 243 Z"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <circle cx="82" cy="175" r="15" fill="#164e63"/>
+    <text x="82" y="180" text-anchor="middle" fill="#a5f3fc" font-size="12" font-weight="700">01</text>
+    <text x="75" y="219" fill="#f8fafc" font-size="19" font-weight="700">Validate input</text>
+    <text x="75" y="252" fill="#afbfcd" font-size="14">Required columns,</text>
+    <text x="75" y="274" fill="#afbfcd" font-size="14">IDs, UTC timestamps,</text>
+    <text x="75" y="296" fill="#afbfcd" font-size="14">and scope allowlist</text>
+
+    <circle cx="356" cy="175" r="15" fill="#164e63"/>
+    <text x="356" y="180" text-anchor="middle" fill="#a5f3fc" font-size="12" font-weight="700">02</text>
+    <text x="349" y="219" fill="#f8fafc" font-size="19" font-weight="700">Aggregate</text>
+    <text x="349" y="252" fill="#afbfcd" font-size="14">Group 24 events</text>
+    <text x="349" y="274" fill="#afbfcd" font-size="14">by the 3 authorized</text>
+    <text x="349" y="296" fill="#afbfcd" font-size="14">synthetic assets</text>
+
+    <circle cx="630" cy="175" r="15" fill="#164e63"/>
+    <text x="630" y="180" text-anchor="middle" fill="#a5f3fc" font-size="12" font-weight="700">03</text>
+    <text x="623" y="219" fill="#f8fafc" font-size="19" font-weight="700">Enrich</text>
+    <text x="623" y="252" fill="#afbfcd" font-size="14">Attach fictional host</text>
+    <text x="623" y="274" fill="#afbfcd" font-size="14">metadata and record</text>
+    <text x="623" y="296" fill="#afbfcd" font-size="14">the scope boundary</text>
+
+    <circle cx="904" cy="175" r="15" fill="#115e59"/>
+    <text x="904" y="180" text-anchor="middle" fill="#99f6e4" font-size="12" font-weight="700">04</text>
+    <text x="897" y="219" fill="#f8fafc" font-size="19" font-weight="700">Export &amp; verify</text>
+    <text x="897" y="252" fill="#afbfcd" font-size="14">inventory.csv</text>
+    <text x="897" y="274" fill="#afbfcd" font-size="14">validation_results.csv</text>
+    <text x="897" y="302" fill="#5eead4" font-size="13" font-weight="700">T01 • T02 • T03 PASS</text>
+  </g>
+
+  <text x="57" y="383" fill="#8194a7" font-family="Segoe UI, Arial, sans-serif" font-size="13">Input: practice-data.csv</text>
+  <text x="1147" y="383" text-anchor="end" fill="#8194a7" font-family="Segoe UI, Arial, sans-serif" font-size="13">Python standard library • no third-party packages</text>
+</svg>

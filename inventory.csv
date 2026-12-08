@@ -1,0 +1,5 @@
+asset_id,scope_status,observed_sources,observed_events,total_alerts,high_severity_alerts,synthetic_hostname,synthetic_ip,synthetic_role,fictional_owner
+LAB-01,Authorized (In-Scope),lab-endpoint;lab-gateway;lab-service,health_check;login_failed;policy_denied,9,3,lab01-core.sim.local,10.10.1.11,Primary Application & Auth Host,A. Nkosi (Identity & App Ops Lead)
+LAB-02,Authorized (In-Scope),lab-endpoint;lab-gateway;lab-service,health_check;login_failed;policy_denied,7,2,lab02-gw.sim.local,10.10.1.12,Edge Gateway & Policy Enforcer,M. Patel (Network Security Lead)
+LAB-03,Authorized (In-Scope),lab-endpoint;lab-gateway;lab-service,health_check;login_failed;policy_denied,8,1,lab03-endpt.sim.local,10.10.1.13,Simulated Internal Workstation,S. Dlamini (Endpoint Engineering Lead)
+EXT-99 (Synthetic),Unauthorized (Out-of-Scope),none,none,0,0,prod-legacy.corp.local,192.168.50.99,External Production Mock,Unassigned (Excluded from Lab)

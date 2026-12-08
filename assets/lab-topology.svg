@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title description">
+  <title id="title">Conceptual topology of the authorized synthetic lab</title>
+  <desc id="description">Three fictional lab assets in a simulated private subnet. No machines or network are deployed.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111e2e"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#142437"/>
+      <stop offset="1" stop-color="#10202e"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020617" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="650" rx="28" fill="url(#background)"/>
+  <circle cx="1070" cy="90" r="130" fill="#14b8a6" opacity=".06"/>
+  <circle cx="120" cy="600" r="180" fill="#38bdf8" opacity=".05"/>
+
+  <text x="64" y="76" fill="#f1f5f9" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">A SMALL, EXPLICIT LAB SCOPE</text>
+  <text x="65" y="111" fill="#a9bacb" font-family="Segoe UI, Arial, sans-serif" font-size="17">Logical inventory view • fictional assets • no live systems or traffic</text>
+  <rect x="900" y="54" width="235" height="38" rx="19" fill="#123d3a" stroke="#2dd4bf" stroke-opacity=".55"/>
+  <circle cx="922" cy="73" r="5" fill="#5eead4"/>
+  <text x="938" y="79" fill="#99f6e4" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">SIMULATED / IN-SCOPE</text>
+
+  <rect x="64" y="150" width="810" height="420" rx="22" fill="url(#panel)" stroke="#2dd4bf" stroke-opacity=".52" stroke-width="2"/>
+  <text x="94" y="192" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">AUTHORIZED INVENTORY BOUNDARY</text>
+  <text x="94" y="226" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">10.10.1.0/24</text>
+  <text x="815" y="224" text-anchor="end" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="14">Three synthetic asset records</text>
+
+  <path d="M470 272 V297 M236 297 H704 M236 297 V320 M470 297 V320 M704 297 V320" fill="none" stroke="#3b7281" stroke-width="2" stroke-dasharray="5 7"/>
+  <circle cx="470" cy="297" r="5" fill="#5eead4"/>
+
+  <g filter="url(#shadow)">
+    <rect x="104" y="320" width="264" height="168" rx="16" fill="#172b3b" stroke="#29465a"/>
+    <rect x="388" y="320" width="264" height="168" rx="16" fill="#172b3b" stroke="#29465a"/>
+    <rect x="672" y="320" width="164" height="168" rx="16" fill="#172b3b" stroke="#29465a"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="126" y="342" width="44" height="25" rx="12" fill="#164e63"/>
+    <text x="148" y="359" text-anchor="middle" fill="#a5f3fc" font-size="12" font-weight="700">APP</text>
+    <text x="126" y="399" fill="#f8fafc" font-size="21" font-weight="700">LAB-01</text>
+    <text x="126" y="426" fill="#b3c3d1" font-size="14">Application &amp; auth host</text>
+    <text x="126" y="460" fill="#5eead4" font-size="14" font-weight="600">10.10.1.11</text>
+
+    <rect x="410" y="342" width="58" height="25" rx="12" fill="#164e63"/>
+    <text x="439" y="359" text-anchor="middle" fill="#a5f3fc" font-size="12" font-weight="700">EDGE</text>
+    <text x="410" y="399" fill="#f8fafc" font-size="21" font-weight="700">LAB-02</text>
+    <text x="410" y="426" fill="#b3c3d1" font-size="14">Gateway &amp; policy</text>
+    <text x="410" y="460" fill="#5eead4" font-size="14" font-weight="600">10.10.1.12</text>
+
+    <rect x="694" y="342" width="60" height="25" rx="12" fill="#164e63"/>
+    <text x="724" y="359" text-anchor="middle" fill="#a5f3fc" font-size="12" font-weight="700">ENDPT</text>
+    <text x="694" y="399" fill="#f8fafc" font-size="21" font-weight="700">LAB-03</text>
+    <text x="694" y="426" fill="#b3c3d1" font-size="14">Workstation</text>
+    <text x="694" y="460" fill="#5eead4" font-size="14" font-weight="600">10.10.1.13</text>
+  </g>
+
+  <rect x="904" y="150" width="232" height="420" rx="22" fill="#211e27" stroke="#f59e0b" stroke-opacity=".6" stroke-width="2"/>
+  <rect x="928" y="176" width="135" height="27" rx="13" fill="#4a2d17"/>
+  <text x="995" y="194" text-anchor="middle" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">OUT OF SCOPE</text>
+  <text x="928" y="251" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">EXT-99</text>
+  <text x="928" y="283" fill="#c6b8a6" font-family="Segoe UI, Arial, sans-serif" font-size="14">Synthetic boundary record</text>
+  <line x1="928" y1="310" x2="1110" y2="310" stroke="#6b4c29"/>
+  <text x="928" y="348" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">192.168.50.99</text>
+  <text x="928" y="389" fill="#a99c8d" font-family="Segoe UI, Arial, sans-serif" font-size="13">Documented for scope</text>
+  <text x="928" y="411" fill="#a99c8d" font-family="Segoe UI, Arial, sans-serif" font-size="13">validation only.</text>
+  <text x="928" y="460" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Never accessed or scanned</text>
+  <text x="928" y="481" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="13">by this project.</text>
+
+  <text x="66" y="615" fill="#8194a7" font-family="Segoe UI, Arial, sans-serif" font-size="13">Conceptual diagram only — asset metadata and all telemetry are synthetic training data.</text>
+</svg>
